@@ -1,0 +1,11 @@
+{
+  "produtos": [
+    {
+      "nome": "banana",
+      "preco": 10,
+      "estoque": 1000,
+      "id": "N2d2fldsOZE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
